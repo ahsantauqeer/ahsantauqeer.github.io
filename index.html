@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Ahsan Tauqeer · AI / LLM Engineer</title>
+  <meta name="description" content="AI / LLM engineer. I build LLM systems and measure whether they actually work: training, retrieval, agents, model serving and small fine-tuned models.">
+  <meta property="og:title" content="Mohammed Ahsan Tauqeer · AI / LLM Engineer">
+  <meta property="og:description" content="A from-scratch LLM, an agentic RAG assistant, an LLM gateway and a distilled judge model, each with measured results.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M3.5 16C7.5 9.5 11.5 7.5 16 7.5s8.5 2 12.5 8.5c-4 6.5-8 8.5-12.5 8.5S7.5 22.5 3.5 16Z' fill='none' stroke='%233ccf9a' stroke-width='2.2' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%233ccf9a'/%3E%3Ccircle cx='16' cy='16' r='2.1' fill='%23062218'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><svg class="eye" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><g class="lid"><path d="M2.5 16C7 8.6 11.4 6.2 16 6.2s9 2.4 13.5 9.8C25 23.4 20.6 25.8 16 25.8S7 23.4 2.5 16Z" fill="rgba(60,207,154,.06)" stroke="#3ccf9a" stroke-width="1.9" stroke-linejoin="round"/><g class="iris"><circle cx="16" cy="16" r="5.6" fill="#3ccf9a"/><circle cx="16" cy="16" r="2.4" fill="#06140f"/><circle cx="17.7" cy="14.3" r="1.05" fill="#eafff6"/></g></g></svg><span>ahsan<i>.tauqeer</i></span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#system">System</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow">AI / LLM Engineer</p>
+    <div class="hero-head">
+      <svg class="eye" width="96" height="96" viewBox="0 0 32 32" aria-hidden="true"><g class="lid"><path d="M2.5 16C7 8.6 11.4 6.2 16 6.2s9 2.4 13.5 9.8C25 23.4 20.6 25.8 16 25.8S7 23.4 2.5 16Z" fill="rgba(60,207,154,.06)" stroke="#3ccf9a" stroke-width="1.9" stroke-linejoin="round"/><g class="iris"><circle cx="16" cy="16" r="5.6" fill="#3ccf9a"/><circle cx="16" cy="16" r="2.4" fill="#06140f"/><circle cx="17.7" cy="14.3" r="1.05" fill="#eafff6"/></g></g></svg>
+      <h1 class="cursor">Mohammed Ahsan Tauqeer</h1>
+    </div>
+    <p class="lede">I build LLM systems and measure whether they actually work, from training a language model from scratch to retrieval, agents, model serving and small fine-tuned models.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">See the work</a>
+      <a class="btn" href="https://github.com/ahsantauqeer" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://huggingface.co/ahsan1339" target="_blank" rel="noopener">Hugging Face</a>
+      <a class="btn" href="mailto:mohammedahsantauqeer@gmail.com">Email</a>
+    </div>
+
+    <dl class="stats">
+      <div><dt>$13</dt><dd>GPU bill to train a 201M-parameter LLM from scratch</dd></div>
+      <div><dt>32.05%</dt><dd>HellaSwag acc_norm, beating GPT-2 Small (29.75%) on &lt;¼ of the data</dd></div>
+      <div><dt>29 s → 6 s</dt><dd>median time per question after swapping in my distilled judge</dd></div>
+      <div><dt>0.1 ms</dt><dd>p50 overhead of my LLM gateway in front of every model call</dd></div>
+    </dl>
+  </section>
+
+  <!-- FEATURED: PURELANDS -->
+  <section id="work" class="wrap section">
+    <p class="kicker">01 · Featured</p>
+    <article class="feature card">
+      <div class="feature-head">
+        <div>
+          <div class="feature-title"><svg class="eye" width="36" height="36" viewBox="0 0 32 32" aria-hidden="true"><g class="lid"><path d="M2.5 16C7 8.6 11.4 6.2 16 6.2s9 2.4 13.5 9.8C25 23.4 20.6 25.8 16 25.8S7 23.4 2.5 16Z" fill="rgba(60,207,154,.06)" stroke="#3ccf9a" stroke-width="1.9" stroke-linejoin="round"/><g class="iris"><circle cx="16" cy="16" r="5.6" fill="#3ccf9a"/><circle cx="16" cy="16" r="2.4" fill="#06140f"/><circle cx="17.7" cy="14.3" r="1.05" fill="#eafff6"/></g></g></svg><h2>PureLands <span class="muted">· a 201M LLM trained from scratch</span></h2></div>
+          <p class="tags"><span>PyTorch</span><span>Muon</span><span>Pre-training</span><span>SFT</span><span>ONNX</span><span>WebGPU</span></p>
+        </div>
+        <a class="btn primary" href="https://huggingface.co/spaces/ahsan1339/purelands-chat" target="_blank" rel="noopener">Chat with it in your browser →</a>
+      </div>
+
+      <div class="cols">
+        <div>
+          <h3>Problem</h3>
+          <p>Can one person train a useful language model from zero, with no pretrained weights and no training framework, on a budget they can pay for themselves?</p>
+          <h3>Approach</h3>
+          <ul>
+            <li>A Llama-style decoder (16 layers, width 896, RoPE, RMSNorm, QK-norm, SwiGLU) in plain PyTorch.</li>
+            <li>The <b>Muon</b> optimizer for weight matrices, AdamW for embeddings and norms.</li>
+            <li>A <b>budget-aware training loop</b>: given the GPU's hourly price and a dollar budget, it measures its own throughput and works out how many tokens it can afford. It also does crash-safe checkpoints, exact resume and loss-spike rollback.</li>
+            <li>2.27B tokens of FineWeb-Edu on one rented H200, then chat fine-tuning on SmolTalk (29 minutes on an H100).</li>
+            <li>Exported to ONNX (fp16 and int8, with KV cache) so it <b>runs entirely in the browser</b>: nothing is sent to a server.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Result</h3>
+          <table class="results">
+            <thead><tr><th></th><th>PureLands-200M</th><th>GPT-2 Small</th></tr></thead>
+            <tbody>
+              <tr><td>Parameters</td><td>201M</td><td>124M</td></tr>
+              <tr><td>Training tokens</td><td class="win">2.27B</td><td>~10B</td></tr>
+              <tr><td>HellaSwag acc_norm</td><td class="win">32.05%</td><td>29.75%</td></tr>
+              <tr><td>HellaSwag acc</td><td class="win">29.70%</td><td>28.56%</td></tr>
+              <tr><td>GPU cost</td><td class="win">~$13</td><td>n/a</td></tr>
+            </tbody>
+          </table>
+          <p class="note">All 10,042 HellaSwag validation examples, scored identically for both models. Chat fine-tuning left HellaSwag unchanged (32.22%). 34 CPU tests cover the model, optimizer, data loader, schedule, budget maths and resume.</p>
+          <div class="links">
+            <a href="https://github.com/ahsantauqeer/purelands" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/ahsantauqeer/purelands/blob/main/docs/TECHNICAL.md" target="_blank" rel="noopener">Technical write-up</a>
+            <a href="https://huggingface.co/ahsan1339/PureLands-200M-Chat" target="_blank" rel="noopener">Model on HF</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- CONNECTED SYSTEM -->
+  <section id="system" class="wrap section">
+    <p class="kicker">02 · One system, three projects</p>
+    <h2 class="section-title">An LLM stack I built and measured end to end</h2>
+    <p class="section-lede">The gateway serves every model call. ResearchPilot is the application built on it. rp-judge is a small model I trained to take over one slow step of ResearchPilot's agent, routed through the gateway as a single alias.</p>
+
+    <figure class="diagram card">
+      <svg viewBox="0 0 900 300" role="img" aria-labelledby="dtitle">
+        <title id="dtitle">ResearchPilot calls the LLMOps gateway, which routes the judge alias to rp-judge and other aliases to larger models</title>
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+        </defs>
+        <!-- ResearchPilot -->
+        <g>
+          <rect x="20" y="70" width="230" height="160" rx="12" class="d-box"/>
+          <text x="40" y="104" class="d-title">ResearchPilot</text>
+          <text x="40" y="126" class="d-sub">agentic RAG · LangGraph</text>
+          <text x="40" y="162" class="d-mono">plan → retrieve</text>
+          <text x="40" y="184" class="d-mono">→ <tspan class="d-hl">evaluate</tspan> → answer</text>
+          <text x="40" y="212" class="d-sub">citations checked in code</text>
+        </g>
+        <!-- Gateway -->
+        <g>
+          <rect x="330" y="40" width="230" height="220" rx="12" class="d-box"/>
+          <text x="350" y="74" class="d-title">LLMOps gateway</text>
+          <text x="350" y="96" class="d-sub">routing · failover · cache · metrics</text>
+          <rect x="350" y="116" width="190" height="28" rx="6" class="d-alias hl"/><text x="362" y="135" class="d-mono">judge</text>
+          <rect x="350" y="152" width="190" height="28" rx="6" class="d-alias"/><text x="362" y="171" class="d-mono">general</text>
+          <rect x="350" y="188" width="190" height="28" rx="6" class="d-alias"/><text x="362" y="207" class="d-mono">grader · teacher</text>
+          <text x="350" y="244" class="d-sub">Prometheus / Grafana</text>
+        </g>
+        <!-- Backends -->
+        <g>
+          <rect x="640" y="40" width="240" height="64" rx="12" class="d-box hl"/>
+          <text x="658" y="68" class="d-title">rp-judge · 1.5B</text>
+          <text x="658" y="89" class="d-sub">LoRA-distilled · Ollama</text>
+          <rect x="640" y="118" width="240" height="64" rx="12" class="d-box"/>
+          <text x="658" y="146" class="d-title sm">qwen3.5:4b</text>
+          <text x="658" y="167" class="d-sub">local · Ollama</text>
+          <rect x="640" y="196" width="240" height="64" rx="12" class="d-box"/>
+          <text x="658" y="224" class="d-title sm">gpt-oss-20b / 120b</text>
+          <text x="658" y="245" class="d-sub">hosted · Groq / OpenRouter</text>
+        </g>
+        <!-- arrows -->
+        <path d="M250 150 L328 150" class="d-line" marker-end="url(#arr)"/>
+        <path d="M540 130 L638 72" class="d-line hl" marker-end="url(#arr)"/>
+        <path d="M540 166 L638 150" class="d-line" marker-end="url(#arr)"/>
+        <path d="M540 202 L638 228" class="d-line" marker-end="url(#arr)"/>
+        <path d="M540 130 C 600 130, 600 140, 638 140" class="d-line dash"/>
+      </svg>
+      <figcaption class="d-cap">Dashed line: the gateway falls back to the 4B model if the judge is unavailable.</figcaption>
+    </figure>
+
+    <div class="grid3">
+      <!-- LLMOps -->
+      <article class="card project">
+        <p class="num">02a</p>
+        <h3>LLMOps Platform</h3>
+        <p class="tags"><span>FastAPI</span><span>Ollama</span><span>Groq</span><span>Redis</span><span>PostgreSQL</span><span>Prometheus</span><span>Grafana</span></p>
+        <p><b>Problem.</b> Apps shouldn't hard-code which model or provider serves them, or fail when one goes down.</p>
+        <p><b>Approach.</b> One OpenAI-compatible endpoint. Clients ask for an alias like <code>fast</code>; a deterministic router picks the backend by priority, health and context limit, with timeouts, bounded retries, failover, SSE streaming, a tenant-scoped cache, hashed API keys and rate limits.</p>
+        <ul class="metrics">
+          <li><b>0.1 ms</b> p50 gateway overhead</li>
+          <li><b>4.8 s → 30 ms</b> median latency on cache hits</li>
+          <li><b>1,490</b> requests in a day of testing, every error deliberate</li>
+          <li>Load-tested at 1/8/32 clients; found and fixed a SQLite bottleneck</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/ahsantauqeer/llmops-platform" target="_blank" rel="noopener">Code</a>
+          <a href="https://github.com/ahsantauqeer/llmops-platform/blob/main/docs/TECHNICAL_DOCUMENTATION.md" target="_blank" rel="noopener">Design doc</a>
+        </div>
+      </article>
+
+      <!-- ResearchPilot -->
+      <article class="card project">
+        <p class="num">02b</p>
+        <h3>ResearchPilot</h3>
+        <p class="tags"><span>LangGraph</span><span>FastAPI</span><span>Qdrant</span><span>BM25</span><span>Reranker</span><span>Streamlit</span></p>
+        <p><b>Problem.</b> RAG assistants invent citations and answer even when the documents don't contain the answer.</p>
+        <p><b>Approach.</b> A LangGraph agent plans queries, retrieves (dense + BM25 + rerank), judges whether the evidence is enough, and refines within a hard round limit. Every <code>[S#]</code> citation is verified in code against the passages given to the model; filenames and pages come from metadata, never model text.</p>
+        <ul class="metrics">
+          <li><b>87.9%</b> answers correct on 67 gold questions</li>
+          <li><b>100%</b> correct refusal on unanswerable questions</li>
+          <li>6 systems compared (baseline → full agent) with bootstrap 95% CIs</li>
+          <li>Prompt-injection PDF in the test suite</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/ahsantauqeer/researchpilot" target="_blank" rel="noopener">Code</a>
+          <a href="https://github.com/ahsantauqeer/researchpilot/blob/main/ResearchPilot%20Technical%20Report.pdf" target="_blank" rel="noopener">Technical report</a>
+        </div>
+      </article>
+
+      <!-- rp-judge -->
+      <article class="card project">
+        <p class="num">02c</p>
+        <h3>rp-judge</h3>
+        <p class="tags"><span>LoRA</span><span>Unsloth</span><span>Distillation</span><span>Qwen2.5</span><span>GGUF</span><span>Ollama</span></p>
+        <p><b>Problem.</b> ResearchPilot's "is this evidence enough?" step took 112 s of a 279 s run on a 4B model. It's a narrow task with a small JSON output.</p>
+        <p><b>Approach.</b> Labelled 2,922 real agent states with gpt-oss-120b, audited the labels, split by document to prevent leakage, and LoRA-tuned Qwen2.5-1.5B on a free Kaggle T4. Exported to GGUF and served as the gateway's <code>judge</code> alias.</p>
+        <ul class="metrics">
+          <li><b>79.6%</b> accuracy vs <b>70.9%</b> for the 4B it replaces (p = 0.009)</li>
+          <li>Beats its own 120B teacher (74.0%)</li>
+          <li><b>29 s → 6 s</b> median per question, quality unchanged</li>
+          <li>+22 points over prompting the same base model</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/ahsantauqeer/rp-judge" target="_blank" rel="noopener">Code</a>
+          <a href="https://github.com/ahsantauqeer/rp-judge/blob/main/TECHNICAL_REPORT.md" target="_blank" rel="noopener">Report</a>
+          <a href="https://ollama.com/ahsanashlad2011/rp-judge" target="_blank" rel="noopener">Model on Ollama</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="gallery">
+      <figure class="card shot">
+        <img src="assets/dashboard-overview.jpg" alt="LLMOps gateway dashboard: request totals, error rate, fallbacks and provider health" loading="lazy" width="1600" height="624">
+        <figcaption>LLMOps dashboard: 1,490 requests, provider health and a deliberately dead backend detected.</figcaption>
+      </figure>
+      <figure class="card shot">
+        <img src="assets/dashboard-recent-requests.jpg" alt="LLMOps gateway recent requests table with the routing reason for each request" loading="lazy" width="1600" height="900">
+        <figcaption>Every request records the model that served it and why, including failover past an unhealthy primary.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap section">
+    <p class="kicker">03 · Skills</p>
+    <div class="skills">
+      <div class="card"><h3>Training &amp; fine-tuning</h3><p>PyTorch, transformer architecture, pre-training, SFT, LoRA, knowledge distillation, Unsloth, ONNX / GGUF export, evaluation design</p></div>
+      <div class="card"><h3>Retrieval &amp; agents</h3><p>LangGraph, RAG, Qdrant, BM25 + RRF, cross-encoder reranking, citation verification, LLM-as-judge evaluation</p></div>
+      <div class="card"><h3>Serving &amp; LLMOps</h3><p>FastAPI, Ollama, OpenAI-compatible APIs, SSE streaming, caching, Redis, PostgreSQL, Prometheus, Grafana</p></div>
+      <div class="card"><h3>Cloud &amp; infrastructure</h3><p>AWS (Athena, S3, 3-tier architecture), Docker, CI/CD with GitHub Actions, GPU cloud (RunPod, Kaggle), homelab</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap section contact">
+    <svg class="eye" width="48" height="48" viewBox="0 0 32 32" aria-hidden="true"><g class="lid"><path d="M2.5 16C7 8.6 11.4 6.2 16 6.2s9 2.4 13.5 9.8C25 23.4 20.6 25.8 16 25.8S7 23.4 2.5 16Z" fill="rgba(60,207,154,.06)" stroke="#3ccf9a" stroke-width="1.9" stroke-linejoin="round"/><g class="iris"><circle cx="16" cy="16" r="5.6" fill="#3ccf9a"/><circle cx="16" cy="16" r="2.4" fill="#06140f"/><circle cx="17.7" cy="14.3" r="1.05" fill="#eafff6"/></g></g></svg>
+    <h2 class="section-title">Let's talk</h2>
+    <div class="cta">
+      <a class="btn primary" href="mailto:mohammedahsantauqeer@gmail.com">mohammedahsantauqeer@gmail.com</a>
+      <a class="btn" href="https://github.com/ahsantauqeer" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://huggingface.co/ahsan1339" target="_blank" rel="noopener">Hugging Face</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p>© 2026 Mohammed Ahsan Tauqeer · Hand-written HTML &amp; CSS, hosted on GitHub Pages.</p>
+</footer>
+
+</body>
+</html>
