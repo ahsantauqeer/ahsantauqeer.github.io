@@ -1,5 +1,5 @@
 // Generated ambient sound: a slow, quiet synth drone made live with the Web Audio API.
-// No audio files. Off by default; the visitor turns it on with the nav button.
+// No audio files. On by default (starts at the visitor's first click or key press); the nav button turns it off.
 (() => {
   const btn = document.getElementById("sound");
   if (!btn || !(window.AudioContext || window.webkitAudioContext)) { if (btn) btn.hidden = true; return; }
@@ -112,14 +112,15 @@
   }
 
   function render() {
-    btn.setAttribute("aria-pressed", String(on));
-    btn.querySelector(".state").textContent = on ? "on" : "off";
-    btn.title = on ? "Turn ambient sound off" : "Turn ambient sound on";
+    btn.setAttribute("aria-pressed", String(wanted));
+    btn.querySelector(".state").textContent = wanted ? "on" : "off";
+    btn.title = wanted ? "Turn ambient sound off" : "Turn ambient sound on";
   }
 
   btn.addEventListener("click", () => {
-    on ? stop() : start();
-    try { localStorage.setItem(KEY, on ? "on" : "off"); } catch (e) {}
+    wanted = !wanted;
+    wanted ? start() : stop();
+    try { localStorage.setItem(KEY, wanted ? "on" : "off"); } catch (e) {}
   });
 
   // pause while the tab is hidden
@@ -128,15 +129,17 @@
     document.hidden ? ctx.suspend() : ctx.resume();
   });
 
-  // returning visitor who left it on: browsers need a gesture, so start on the first interaction
+  // On by default unless the visitor turned it off before. Browsers only allow sound
+  // after a user gesture, so it starts on the first click, tap or key press anywhere.
   let saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
-  if (saved === "on") {
-    const kick = (e) => {
-      if (e.target.closest && e.target.closest("#sound")) return; // the button handles itself
-      if (!on) start();
-    };
-    ["pointerdown", "keydown"].forEach(ev => window.addEventListener(ev, kick, { once: true, capture: true }));
-  }
+  let wanted = saved !== "off";
+  const kick = (e) => {
+    if (e.target.closest && e.target.closest("#sound")) return; // the button handles itself
+    if (wanted && !on) start();
+    if (on || !wanted) GESTURES.forEach(ev => window.removeEventListener(ev, kick, true));
+  };
+  const GESTURES = ["pointerdown", "keydown", "touchend"];
+  GESTURES.forEach(ev => window.addEventListener(ev, kick, true));
   render();
 })();
