@@ -180,3 +180,15 @@ h3::before { content: "# "; color: var(--dim); }
   .nav nav a::before { content: ""; }
   .logo i { display: none; }
 }
+
+/* ambient sound toggle */
+.nav nav { display: flex; align-items: center; }
+.sound { margin-left: 24px; font: .82rem var(--mono); color: var(--muted); background: transparent; border: 1px solid var(--line-2); border-radius: 6px; padding: 3px 9px; cursor: pointer; transition: color .15s, border-color .15s, box-shadow .15s; }
+.sound:hover { color: var(--accent); border-color: var(--accent); }
+.sound[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); box-shadow: 0 0 10px var(--glow); }
+.sound[aria-pressed="true"] .note-ic { display: inline-block; animation: bob 1.6s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-2px); } }
+@media (max-width: 640px) {
+  .sound { margin-left: 10px; padding: 2px 7px; }
+  .sound .state { display: none; }
+}
